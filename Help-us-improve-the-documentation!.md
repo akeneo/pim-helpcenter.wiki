@@ -1,3 +1,0 @@
-You wanna give us a hand on trying to make the best documentation ever for our Julias and Peters? Great! Here is how.
-
-First, a few things you should know. The help center is composed of articles that are gathered in themes. These themes are Julia's or Peter's themes, knowing Julia is our dear daily end-user, whereas Peter is in charge of setting the PIM up and is responsible for its smooth running.
