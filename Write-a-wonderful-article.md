@@ -77,35 +77,35 @@ Perfect! Don't change a thing.
 :::
 ```
 
-![Info alert](readme-img/info-alert.png)
+![Info alert](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/info-alert.png)
 ```
 ::: info
 Eine gute info
 :::
 ```
 
-![Warning alert](readme-img/warning-alert.png)
+![Warning alert](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/warning-alert.png)
 ```
 ::: warning
 Hmm... Not so good. I'm warning you.
 :::
 ```
 
-![Danger alert](readme-img/danger-alert.png)
+![Danger alert](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/danger-alert.png)
 ```
 ::: danger
 You sure? it's sounds like Pipou spoiled GOT!
 :::
 ```
 
-![Tip alert](readme-img/tips-alert.png)
+![Tip alert](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/tips-alert.png)
 ```
 ::: tips
 An Akeneo thing. Like Ziggy for instance.
 :::
 ```
 
-![EE alert](readme-img/ee-alert.png)
+![EE alert](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/ee-alert.png)
 ```
 ::: ee
 Entreprise Edition only. A very serious thing here.
@@ -114,7 +114,7 @@ Entreprise Edition only. A very serious thing here.
 
 **Emojis for the fun**
 
-![Emojis](readme-img/emojis.png)
+![Emojis](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/emojis.png)
 ```
 :) :tada: :wink:
 ```
