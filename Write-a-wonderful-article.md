@@ -128,4 +128,4 @@ That's not enough? You also want to add some links to other articles? That's eas
 
 
 # Excited to see the result?
-To deploy on your own computer and see the result of your wonderful article, you will need to follow the " Install/preview the help center" section.
+To deploy on your own computer and see the result of your wonderful article, you will need to follow the [ Install/preview the help center](https://github.com/akeneo/pim-helpcenter/wiki/Install-or-preview-the-help-center) section.
