@@ -70,7 +70,7 @@ Here is the list of what you can do.
 
 **Amazing alert blocks**
 
-![Success alert](pim-helpcenter/readme-img/success-alert.png)
+![Success alert](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/success-alert.png)
 ```
 ::: success
 Perfect! Don't change a thing.
