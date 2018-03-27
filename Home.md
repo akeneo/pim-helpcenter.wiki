@@ -1,6 +1,17 @@
-You are an amazing person and you want to contribute to our dear Help center! 
+**Wanna contribute to our dear Help center?**  
+You landed in the right place!
 
-Here, you will find everything to:
+1- You are amazing.
+You can be proud of yourself and tell your mum about it.
+
+2- You can read the following sections:
  - [Write a wonderful article](https://github.com/akeneo/pim-helpcenter/wiki/Write-a-wonderful-article),
  - [Fix a glitch or a typo in one of the articles](https://github.com/akeneo/pim-helpcenter/wiki/Fix-a-glitch-or-a-typo),
  - [Install or preview the Help center website](https://github.com/akeneo/pim-helpcenter/wiki/Install-or-preview-the-help-center)
+
+We hope you will love writing documentation with us.
+If you encounter any issue while doing it, do not hesitate to open an [issue](https://github.com/akeneo/pim-helpcenter/issues) in this repository. We are here to help.
+
+Thanks again!
+Stay awesome. ;)
+
