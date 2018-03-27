@@ -69,6 +69,7 @@ We also added some extras to allow you even more customization and presentation 
 Here is the list of what you can do.
 
 **Amazing alert blocks**
+
 ![Success alert](readme-img/success-alert.png)
 ```
 ::: success
