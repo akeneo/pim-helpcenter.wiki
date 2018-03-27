@@ -4,4 +4,4 @@ Go in the `content/md` and search for the article where you found the problem. T
 
 If you are having a hard time with the Mardown file to understand how it works, take a look at the "Write a wonderful article" section.
 
-To live view your changes, see the "Install/preview the help center" section.
+To live view your changes, see the [Install/preview the help center](https://github.com/akeneo/pim-helpcenter/wiki/Install-or-preview-the-help-center) section.
