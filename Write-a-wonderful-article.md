@@ -68,12 +68,15 @@ It's classic Markdown and you've learned everything about it a couple of section
 Don't forget to use first level titles (`# My title`) inside your article so as the help center is able to build a summary of your article.
 
 ## Images
-Wanna pimp your article with some beautiful images? Go ahead! We love them! First, add your image in the `content/img` folder. Then, use the following line in your markdown: `![replacement-text](../img/my-image.png)`
-Images are automatically centered. You don't need to bother about that.
+Wanna pimp your article with some beautiful images? Go ahead! We love them!  
+First, add your image in the `content/img` folder. Then, use the following line in your markdown: `![replacement-text](../img/my-image.png)`
+
+Images are automatically centered. You don't need to bother about that.  
 If you have a very big image tough, it will be better to resize it to a 840px width.
 
 ## Links
-That's not enough? You also want to add some links to other articles? That's easy! Here: `[I want this to be a link](/articles/id-of-the-article.html)`.
+That's not enough? You also want to add some links to other articles?  
+That's easy! Here: `[I want this to be a link](/articles/id-of-the-article.html)`.
 
 ## Extras
 We also added some extras to allow you even more customization and presentation effects. Wow!
