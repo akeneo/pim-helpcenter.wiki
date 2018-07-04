@@ -1,6 +1,22 @@
+First, a few things you should know. The help center is composed of articles that are gathered in themes. These themes are Julia's or Peter's themes, knowing Julia is our dear daily end-user, whereas Peter is in charge of setting the PIM up and is responsible for its smooth running.
+
+# Let's talk about themes
+You will find the themes in the files named `themes-for-julia.json` and `themes-for-peter.json` in the `content` folder.
+
+If you take a look at one of this file, you will see that this is a very simple JSON. There is a key named `"themes"` whose structure is the following:
+- Each key is the identifier of a theme: It should be unique among all themes and it should only use lowercase with hyphens between words.
+- Each theme has a title: It is the title used in the "Themes" pages.
+- Each theme has a description: It is the description used in the "Themes" pages.
+
+If you want to create a new theme, you just have to add a new key in one of the two files, depending on if this new theme will be more interesting for Julia or Peter. You can't put it in both files. You have to choose. Yeah, life is always about hard choices! :)
+
+# The Markdown format
+
 All articles are stored in Markdown files, that you will find in the `content/md` folder.
 
 Are you familiar with [Markdown](https://en.wikipedia.org/wiki/Markdown)? If not, here is a good [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to make your first steps into this crazy world. Don't worry, it's easy.
+
+# Your first article's creation
 
 So now you know everything about Markdown, you are ready to create your first article. As said earlier, you will find the articles in the `content/md` folder.
 
