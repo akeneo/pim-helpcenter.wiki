@@ -70,8 +70,8 @@ When you are satisfied with your article translation, you can submit it for revi
 ![Propose new file](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-new-file.png)
 
 ⚠️ __Please be sure to select the `Create a new branch for this commit and start a pull request` option. It's really important.__  ⚠️ 
-To finish, click on the `Propose a new file` button.  
-Your Pull Request is now created!
+
+To finish, click on the `Propose a new file` button. Your Pull Request is now created!
 
 ### 10. Wait for proofreading  
 Your pull request is a translation proposal. It will be reviewed by one of our Akeneo teammates. You will probably need to fix some spelling or grammatical mistakes. But it's totally fine.
