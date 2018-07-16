@@ -6,11 +6,13 @@ This is a guide to help you go through this process, but you'll see, it's not re
 First things first, you'll need a Github account. Cause you're going to create pull requests (or PRs) like a grownup. 😉 
 
 ### 2. Choose the article you wanna translate  
-The help center is composed of a lot of articles. It would be wonderful if you could translate each one of them, but we are well aware that we are not living in a Disney movie, so if you begin with at least one article, it would be a great first step. 😄 
-So, you'll have to choose the article you are going to translate.
+The help center is composed of a lot of articles. It would be wonderful if you could translate each one of them, but we are well aware that we are not living in a Disney movie, so if you begin with at least one article, it would be a great first step. 😄  
+So, you'll have to choose the article you are going to translate.  
 Some pro tips:
 - You can find the articles in the `content/md` folder, as you can see in the GIF below.  
+
 ![Articles folders](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/articles-location.gif)  
+
 They are distributed in the different folders. Don't hesitate to browse them all in order to find the perfect article to translate.
 - All articles do not have the same length. The shorter is only 22 lines long, the bigger has more than 300 lines. As we will only accept articles that are entirely translated, please choose one that you know you'll be able to fully translate.
 - Check that the article you choose is not already translated. If you can find a file named `my-article_fr.md`, it means that a French translation already exists for this file. If you can find a file named `my-article_de.md`, it means that a German translation already exists for this file.
