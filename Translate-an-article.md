@@ -7,6 +7,7 @@ First things first, you'll need a Github account. Cause you're going to create p
 
 ### 2. Choose the article you wanna translate  
 The help center is composed of a lot of articles. It would be wonderful if you could translate each one of them, but we are well aware that we are not living in a Disney movie, so if you begin with at least one article, it would be a great first step. 😄  
+
 So, you'll have to choose the article you are going to translate.  
 Some pro tips:
 - You can find the articles in the `content/md` folder, as you can see in the GIF below.  
@@ -19,6 +20,7 @@ They are distributed in the different folders. Don't hesitate to browse them all
 
 ### 3. Create a new file  
 Now, it's time to create a file. To do so, in the Github interface, click on the `Create a new file` button in the same folder in which is located the English version of the article.  
+
 Github will then ask you for a file name. Let's take an example. Let's say you want to translate it in German and the name of the English version of the article is `i-love-britney-spears_en.md`. Your new file should then be called `i-love-britney-spears_de.md`. If you want to translate it in French, create a file named `i-love-britney-spears_fr.md`.
 
 ### 4. Learn how to write Markdown  
@@ -26,18 +28,25 @@ Our articles are written in Markdown. If you don't know yet how to write in this
 
 ### 5. Initialise your file  
 In a new browser tab (yolo!), open the English version of your article, click on the `Raw` button and copy the whole content.  
+
 Go back to your previous tab, where you were creating your article and paste this content into the `Edit new file` section.
 
 ### 6. Translate the headers information  
-The header part of your article is easy to locate, it's the part surrounded by `---` blocks and it is always at the top of the content. Pretty logic for a header, don't you think? :wink:  
+The header part of your article is easy to locate, it's the part surrounded by `---` blocks and it is always at the top of the content. Pretty logic for a header, don't you think? :wink: 
+ 
 In this header, there is only one information to translate: it's the title of the article. You'll find it after the `title:` string. Just replace the existing English title with your amazing translation.  
+
 FYI, this title will appear at the top of the article in the help center website and it will be used as links in the "Themes" pages.  
-You can put some words in bold inside the title by using the following syntax `**bold**`. If the first word of your title is a bold word, you will have to use quotes to make it work. Example: `title: "**Crazy** is this title"`
+
+You can put some words in bold inside the title by using the following syntax `**bold**`. If the first word of your title is a bold word, you will have to use quotes to make it work. Example: `title: "**Crazy** is this title"`.
+
 You don't need to translate *anything else* in this header. So DON'T touch anything else.
  
 ### 7. Translate the article content  
 After the end of the header, you'll find the content of the article. As you copy-pasted it from the English version, well, it's totally in English.  
+
 Your job is now to translate everything into your language.  
+
 Some pro tips:  
 - Don't forget to follow the Markdown format.
 - To fully understand how the content is made up, don't hesitate to browse this [section of documentation](https://github.com/akeneo/pim-helpcenter/wiki/Write-a-wonderful-article#write-the-content).
