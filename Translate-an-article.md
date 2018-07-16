@@ -69,7 +69,7 @@ When you are satisfied with your article translation, you can submit it for revi
 
 ![Propose new file](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-new-file.png)
 
-__Please be sure to select the `Create a new branch for this commit and start a pull request` option. It's really important.__  
+⚠️ __Please be sure to select the `Create a new branch for this commit and start a pull request` option. It's really important.__  ⚠️ 
 To finish, click on the `Propose a new file` button.  
 Your Pull Request is now created!
 
