@@ -56,7 +56,8 @@ Some pro tips:
 
 ### 8. What about screenshots?  
 Regarding the PIM screenshots that you can find inside your article, you will have to provide a translated version of these ones.  
-- Go in your PIM, select your language as UI locale and catalog locale,
+- Go in your PIM and resize your browser window to match a width of 1280px,
+- Select your language as UI locale and catalog locale,
 - Don't forget to give labels to your entities (attributes, attribute groups,...) for your language,
 - Take a screenshot of the best quality you can,
 - Resize it to an 840px width,
