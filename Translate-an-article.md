@@ -72,7 +72,8 @@ When you are satisfied with your article translation, you can submit it for revi
 
 To finish, click on the `Propose new file` button. 
 
-Then, a new page is loaded. Click on the `Create pull request` button at the top of the page.
+Then, a new page is loaded. Click on the `Create pull request` button at the top of the page.  
+Then, again, on the next page, click on the `Create pull request` button.
  
 Perfect! Your Pull Request is now created!
 
