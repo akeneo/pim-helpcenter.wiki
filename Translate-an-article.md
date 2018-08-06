@@ -66,13 +66,15 @@ Regarding the PIM screenshots that you can find inside your article, you will ha
 - Go into your article and change the link to the screenshot to match your new name.
 
 ### 9. Create your PR  
-When you are satisfied with your article translation, you can submit it for reviewal by creating a Pull Request (PR). To do so, scroll down to the end of the page and complete the `Commit new file` section, like shown in the following screenshot.  
+When you are satisfied with your article translation, you can submit it for reviewal by creating a Pull Request (PR). To do so, scroll down to the end of the page and complete the `Propose new file` section, like shown in the following screenshot.  
 
 ![Propose new file](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-new-file.png)
 
-⚠️ __Please be sure to select the `Create a new branch for this commit and start a pull request` option. It's really important.__  ⚠️ 
+To finish, click on the `Propose new file` button. 
 
-To finish, click on the `Propose a new file` button. Your Pull Request is now created!
+Then, a new page is loaded. Click on the `Create pull request` button at the top of the page.
+ 
+Perfect! Your Pull Request is now created!
 
 ### 10. Wait for proofreading  
 Your pull request is a translation proposal. It will be reviewed by one of our Akeneo teammates. You will probably need to fix some spelling or grammatical mistakes. But it's totally fine.
