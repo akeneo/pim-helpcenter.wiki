@@ -62,8 +62,13 @@ Regarding the PIM screenshots that you can find inside your article, you will ha
 - Take a screenshot of the best quality you can,
 - Resize it to an 840px width,
 - Rename it to match the name of the already existing English one and add a suffix at the end corresponding to your language (ex: The English screenshot name was `Screenshot_Amazing_Britney.png`. Name your newly created screenshot `Screenshot_Amazing_Britney_de.png`),
-- Upload it into the `img` folder, that is located in the same folder as your article,
-- Go into your article and change the link to the screenshot to match your new name.
+- Go into your article and change the link to the screenshot to match your new name.  
+  
+To finish, you'll have to upload it on Github. To do so, when you are on your pull request, on the `Files changed` tab, click on the pencil in the top right corner of your screen. Then, click on the `Code` tab, go into the `img` folder, that is located in the same folder as your article, and click on the `Upload files` button, like shown in the gif below.
+
+![Upload images](TODO)
+
+
 
 ### 9. Create your PR  
 When you are satisfied with your article translation, you can submit it for reviewal by creating a Pull Request (PR). To do so, scroll down to the end of the page and complete the `Propose new file` section, like shown in the following screenshot.  
