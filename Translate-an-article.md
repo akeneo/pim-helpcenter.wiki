@@ -83,7 +83,11 @@ Then, again, on the next page, click on the `Create pull request` button.
 Perfect! Your Pull Request is now created!
 
 ### 10. Wait for proofreading  
-Your pull request is a translation proposal. It will be reviewed by one of our Akeneo teammates. You will probably need to fix some spelling or grammatical mistakes. But it's totally fine.
+Your pull request is a translation proposal. It will be reviewed by one of our Akeneo teammates. You will probably need to fix some spelling or grammatical mistakes. But don't worry, it's totally fine.
+
+To add fixes to your pull request, go back to your pull request, click on the `Files changed` tab. Click on the pencil button `Change this file using the online editor` at the top of your Markdown file. You should be brought back to the editable version of your article. Change all the things that need to be fixed. Scroll at the end of your article and in the `Commit changes` section, enter a title for your update, for example "Fix comments". To finish, click on the `Commit changes` button. You're done!
 
 ### 11. Enjoy your newly translated article  
-Once you pull request got all his mistakes fixed and it has been approved, we will merge it and it will appear in our dear Help center! :tada: Congrats and thanks a lot!
+Once you pull request got all his mistakes fixed and it has been approved, we will merge it.  
+We regularly deploy new version of our Help center. So after a few days, it should appear in the online version of our dear Help center! :tada:  
+Congrats and thanks a lot!
