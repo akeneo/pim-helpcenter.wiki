@@ -24,7 +24,7 @@ Now, it's time to create a file. To do so, in the Github interface, click on the
 Github will then ask you for a file name. Let's take an example. Let's say you want to translate it into German and the name of the English version of the article is `i-love-britney-spears_en.md`. Your new file should then be called `i-love-britney-spears_de.md`. If you want to translate it into French, create a file named `i-love-britney-spears_fr.md`.
 
 ### 4. Learn how to write Markdown  
-Our articles are written in Markdown. If you don't know yet how to write in this format, they are wonderful guides available on Internet to help you get started, like this [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). You'll see, it's a simple format.
+Our articles are written in Markdown. If you don't know yet how to write in this format, they are wonderful guides available on the Internet to help you get started, like this [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). You'll see, it's a simple format.
 
 ### 5. Initialise your file  
 In a new browser tab (yolo!), open the English version of your article, click on the `Raw` button and copy the whole content.  
@@ -71,7 +71,7 @@ To finish, you'll have to upload it on Github. To do so, when you are on your pu
 
 
 ### 9. Create your PR  
-When you are satisfied with your article translation, you can submit it for reviewal by creating a Pull Request (PR). To do so, scroll down to the end of the page and complete the `Propose new file` section, like shown in the following screenshot.  
+When you are satisfied with your article translation, you can submit it for reviewal by creating a Pull Request (PR). To do so, scroll down to the end of the page and complete the `Propose new file` section like shown in the following screenshot.  
 
 ![Propose new file](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-new-file.png)
 
@@ -90,12 +90,12 @@ To add fixes to your pull request:
 1.  Click on the `Files changed` tab. 
 1.  Click on the pencil button `Change this file using the online editor` at the top of your Markdown file. You should be brought back to the editable version of your article.
 1.  Change all the things that need to be fixed. 
-1.  Scroll at the end of your article and in the `Commit changes` section, enter a title for your update, for example "Fix comments". 
+1.  Scroll at the end of your article and in the `Commit changes` section, enter a title for your update, for example, "Fix comments". 
 1.  To finish, click on the `Commit changes` button.  
 
 You're done!
 
 ### 11. Enjoy your newly translated article  
-Once you pull request got all his mistakes fixed and it has been approved, we will merge it.  
-We regularly deploy new version of our Help center. So after a few days, it should appear in the online version of our dear Help center! :tada:  
+Once your pull request got all his mistakes fixed and it has been approved, we will merge it.  
+We regularly deploy new versions of our Help center. So after a few days, it should appear in the online version of our dear Help center! :tada:  
 Congrats and thanks a lot!
