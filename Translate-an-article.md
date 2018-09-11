@@ -68,8 +68,9 @@ To do so:
 ![Propose new file - step 3](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-3.png)
 
 Perfect! Your Pull Request is now created!  
-You can see in the following screenshot, what your PR should look like.
-![Propose new file - step 3](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-3.png)
+You can see in the following screenshot, what your PR should look like.  
+
+![Propose new file - step 4](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-4.png)
 
 ### 9. What about screenshots?  
 Regarding the PIM screenshots that you can find inside your article, you will have to provide a translated version of these ones.  
@@ -111,6 +112,7 @@ To add fixes to your pull request:
 ![Fix PR - step 2](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/fix-pr-step-2.png)
 
 You're done! In your pull resquest screen, you should see your message saying _"Fix comments"_, like in the screenshot below.  
+
 ![Fix PR - step 3](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/fix-pr-step-3.png)
 
 
