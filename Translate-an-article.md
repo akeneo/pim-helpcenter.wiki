@@ -120,6 +120,7 @@ You're done! In your pull request screen, you should see your message saying _"F
 
 
 ### 11. Enjoy your newly translated article  
-Once your pull request got all his mistakes fixed and it has been approved, we will merge it.  
-We regularly deploy new versions of our Help center. So after a few days, it should appear in the online version of our dear Help center! :tada:  
-Congrats and thanks a lot!
+At last, you added some beautiful screenshots and your article is just perfect: it's now ready to go into production, aka appear on our Help center.
+The Akeneo team will approve and then merge your pull request inside the base code of the Help center. It should soon be deployed on the version you can see online.
+
+:tada: Congrats and again, thanks a lot! :tada: 
