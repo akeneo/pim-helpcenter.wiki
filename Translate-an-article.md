@@ -101,7 +101,9 @@ To know if your pull request need some fixes, go back to it and check if you hav
 
 ![Fix PR - step 1](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/fix-pr-step-1.png)
 
-To add fixes to your pull request:
+Hmm, of course, we'll be a bit more concrete in our comments in real life. 😉
+
+So now, you have some comments to fix, here is how you do it:
 1.  Go back to your pull request.
 1.  Click on the `Files changed` tab. 
 1.  Click on the pencil button `Change this file using the online editor` at the top of your Markdown file. You should be brought back to the editable version of your article.  
@@ -111,7 +113,7 @@ To add fixes to your pull request:
 1.  To finish, click on the `Commit changes` button.  
 ![Fix PR - step 2](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/fix-pr-step-2.png)
 
-You're done! In your pull resquest screen, you should see your message saying _"Fix comments"_, like in the screenshot below.  
+You're done! In your pull request screen, you should see your message saying _"Fix comments"_, like in the screenshot below.  
 
 ![Fix PR - step 3](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/fix-pr-step-3.png)
 
