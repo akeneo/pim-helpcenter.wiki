@@ -16,7 +16,7 @@ Some pro tips:
 
 They are distributed in the different folders. Don't hesitate to browse them all in order to find the perfect article to translate.
 - All articles do not have the same length. The shorter is only 22 lines long, the bigger has more than 300 lines. As we will only accept articles that are entirely translated, please choose one that you know you'll be able to fully translate.
-- Check that the article you choose is not already translated. If you can find a file named `my-article_fr.md`, it means that a French translation already exists for this file. If you can find a file named `my-article_de.md`, it means that a German translation already exists for this file.
+- Check that the article you choose is not already/being translated in the following wonderful [file](https://docs.google.com/spreadsheets/d/1nNYvzNmvX1KRuXESxZ5WEgaWCa54T8RFVCT5l5a9Jfg/edit?usp=sharing) (French only for now).
 
 ### 3. Create a new file  
 Now, it's time to create a file. To do so, in the Github interface, click on the `Create a new file` button in the same folder in which is located the English version of the article.  
