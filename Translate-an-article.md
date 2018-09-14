@@ -60,12 +60,12 @@ Some pro tips:
 When you are satisfied with your article translation, you can submit it for reviewal by creating a Pull Request (PR).  
 To do so:
 1. Scroll down to the end of the page and complete the `Propose new file` section like shown in the following screenshot.  
-![Propose new file - step 1](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-1.png)
-1. Click on the `Propose new file` button. 
+![Propose new file - step 1](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-1.png)  
+1. Click on the `Propose new file` button.
 1. Then, a new page is loaded. Click on the `Create pull request` button at the top of the page.  
-![Propose new file - step 2](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-2.png)
+![Propose new file - step 2](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-2.png) 
 1. Then, again, on the next page, click on the `Create pull request` button.  
-![Propose new file - step 3](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-3.png)
+![Propose new file - step 3](https://github.com/akeneo/pim-helpcenter/blob/master/readme-img/propose-pr-step-3.png)  
 
 Perfect! Your Pull Request is now created!  
 You can see in the following screenshot, what your PR should look like.  
