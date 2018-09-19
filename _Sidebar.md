@@ -6,3 +6,4 @@
 - [Translate an article](https://github.com/akeneo/pim-helpcenter/wiki/Translate-an-article)  
   - [What about screenshots?](https://github.com/akeneo/pim-helpcenter/wiki/What-about-screenshots%3F)
   - [Proposed your translated article](https://github.com/akeneo/pim-helpcenter/wiki/Propose-your-translated-article)
+  - [Wait for proofreading](https://github.com/akeneo/pim-helpcenter/wiki/Wait-for-proofreading)
