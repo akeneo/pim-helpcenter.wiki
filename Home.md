@@ -5,6 +5,7 @@ You landed in the right place!
 You can be proud of yourself and tell your mum about it.
 
 2- You can read the following sections:
+ - [Choose your branch](https://github.com/akeneo/pim-helpcenter/wiki/Choose-your-branch),
  - [Write a wonderful article](https://github.com/akeneo/pim-helpcenter/wiki/Write-a-wonderful-article),
  - [Fix a glitch or a typo in one of the articles](https://github.com/akeneo/pim-helpcenter/wiki/Fix-a-glitch-or-a-typo),
  - [Translate an article](https://github.com/akeneo/pim-helpcenter/wiki/Translate-an-article),
