@@ -16,5 +16,5 @@ Basically, it means that you can't merge what we call "partial" documentation: f
 - You forgot to write content for a `v4` feature. You will need to merge your new articles/sections into `v4` and then, cherry-pick your changes on `master`.
 - You want to write new content for a Serenity feature. You will need to merge your new articles/sections into `master`.  
 _**Important note:** Be sure to synchronize your doc merge with the PIM code merge of your feature. Indeed, we need to ensure that every new feature that appears in the PIM is correctly documented in this help center AND that every PIM feature documented in this help center is actually available in the PIM._  
-_**Small tip**: Your squad is working on a big feature that will be available in a month, but you want to save time by progressively writing the documentation? Good for you! Create a feature branch, named for example `chipmunks-rules`. Then, merge progressively your PRs in it.
+_**Small tip**: Your squad is working on a big feature that will be available in a month, but you want to save time by progressively writing the documentation? Good for you! Create a feature branch, named for example `chipmunks-rules`. Then, merge progressively your PRs in it._
 
