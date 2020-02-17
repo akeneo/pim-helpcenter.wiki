@@ -1,4 +1,4 @@
-Before [fixing any typo]() or [writing any new articles](), you will need to know on which branch(es) to apply your changes.
+Before [fixing any typo](https://github.com/akeneo/pim-helpcenter/wiki/Fix-a-glitch-or-a-typo) or [writing any new articles](https://github.com/akeneo/pim-helpcenter/wiki/Write-a-wonderful-article), you will need to know on which branch(es) to apply your changes.
 
 The rules are pretty simple. 
 **For the typos:**
