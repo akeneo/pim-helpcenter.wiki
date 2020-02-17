@@ -1,6 +1,7 @@
 Before [fixing any typo](https://github.com/akeneo/pim-helpcenter/wiki/Fix-a-glitch-or-a-typo) or [writing any new articles](https://github.com/akeneo/pim-helpcenter/wiki/Write-a-wonderful-article), you will need to know on which branch(es) to apply your changes.
 
-The rules are pretty simple. 
+The rules are pretty simple.
+ 
 **For the typos:**
 - You spotted a typo on the `v2` version of the doc. Your changes need to be merged on `v2`. Then, cherry-pick your changes on all the following branches: `v3`, `v4` and `master`.
 - You spotted a typo on the `v3` version of the doc. Your changes need to be merged on `v3`. Then, cherry-pick your changes on all the following branches: `v4` and `master`.
