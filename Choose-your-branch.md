@@ -9,6 +9,6 @@ The rules are pretty simple.
 - You spotted a typo on the `Serenity` version of the doc. Your changes need to be merged on `master`. And that's it!
 
 **For new content:**
-- You want to write new content for a Serenity feature. You will need to merge your new articles/sections into `master`.
 - You forgot to write content for a `v4` feature. You will need to merge your new articles/sections into `v4` and then, cherry-pick your changes on `master`.
+- You want to write new content for a Serenity feature. You will need to merge your new articles/sections into `master`. _**Important note:** Be sure to synchronize your doc merge with the PIM code merge of your feature. Indeed, we need to ensure that every new feature that appears in the PIM is correctly documented in this help center AND that every PIM feature documented in this help center is actually available in the PIM._
 
