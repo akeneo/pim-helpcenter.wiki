@@ -1,6 +1,7 @@
 [Home](https://github.com/akeneo/pim-helpcenter/wiki)
 
-- [Install or preview the help center](https://github.com/akeneo/pim-helpcenter/wiki/Install-or-preview-the-help-center)  
+- [Install or preview the help center](https://github.com/akeneo/pim-helpcenter/wiki/Install-or-preview-the-help-center)
+- [Choose your branch](https://github.com/akeneo/pim-helpcenter/wiki/Choose-your-branch)   
 - [Fix a glitch or a typo](https://github.com/akeneo/pim-helpcenter/wiki/Fix-a-glitch-or-a-typo)  
 - [Write a wonderful article](https://github.com/akeneo/pim-helpcenter/wiki/Write-a-wonderful-article)  
 - [Translate an article](https://github.com/akeneo/pim-helpcenter/wiki/Translate-an-article)  
