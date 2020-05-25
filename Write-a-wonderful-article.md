@@ -90,7 +90,7 @@ First, add your image in the `content/img` folder. Then, use the following line 
 Images are automatically centered. You don't need to bother about that.  
 If you have a very big image tough, it will be better to resize it to an 838px width.
 
-If your images are PIM screenshots, resize your browser window to a smaller width before taking them. The idea behind this is to avoid having unreadable PIM screenshots. When inside your article, you should be able to read the PIM labels in your screenshot in a blink, without the need of your grandma glasses.
+If your images are PIM screenshots, resize your browser window to a smaller width before taking them. The idea behind this is to avoid having unreadable PIM screenshots. When inside your article, you should be able to read the PIM labels in your screenshot in a blink, without the need of your grandma glasses. Another way to take less wide screenshots is to not necessarily take the whole PIM screen, focus on the area you want to show to the user and crop out everything else. 😉 
 
 ## Links
 That's not enough? You also want to add some links to other articles?  
