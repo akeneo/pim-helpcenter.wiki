@@ -88,7 +88,9 @@ Wanna pimp your article with some beautiful images? Go ahead! We love them!
 First, add your image in the `content/img` folder. Then, use the following line in your markdown: `![replacement-text](../img/my-image.png)`
 
 Images are automatically centered. You don't need to bother about that.  
-If you have a very big image tough, it will be better to resize it to a 840px width.
+If you have a very big image tough, it will be better to resize it to an 838px width.
+
+If your images are PIM screenshots, resize your browser window to a smaller width before taking them. The idea behind this is to avoid having unreadable PIM screenshots. When inside your article, you should be able to read the PIM labels in your screenshot in a blink, without the need of your grandma glasses.
 
 ## Links
 That's not enough? You also want to add some links to other articles?  
