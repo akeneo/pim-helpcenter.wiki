@@ -2,7 +2,7 @@ Before [fixing any typo](https://github.com/akeneo/pim-helpcenter/wiki/Fix-a-gli
 
 The rules are pretty simple.
 
-First rule: :rocket: **"Everything you merge on `v2`, `v3`, `v4` and `master` can be deployed at any moment."** :rocket:  
+First rule: :rocket: **"Everything you merge on `v2`, `v3`, `v4` and `master` is automatically deployed in production."** :rocket:  
 _What does it mean?_  
 Basically, it means that you can't merge what we call "partial" documentation: for example, without screenshots or without English proofreading. If you need to separate your work in several PRs, create your own feature branch in which you can progressively merge your PRs. And then, when you're done with your documentation on this feature, merge this branch into the final destination branch. :wink:
 
